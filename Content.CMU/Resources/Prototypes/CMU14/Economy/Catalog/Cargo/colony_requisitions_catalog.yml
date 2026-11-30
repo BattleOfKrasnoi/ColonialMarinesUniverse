@@ -210,8 +210,6 @@
       - cost: 950
         crate: CMUCrateBoxKramerColony
       - cost: 550
-        crate: AU14CrateBoxMod88
-      - cost: 550
         crate: AU14CrateBoxRevolverM2019
       - cost: 600
         crate: AU14CrateBoxRSH9
@@ -237,12 +235,20 @@
         crate: AU14CrateAssortedKnives
       - cost: 450
         crate: CMUCrateBoxNailgun
+      - cost: 150
+        crate: RMCWeaponPistolHG45Aguila
+      - cost: 650
+        crate: RMCPacketGrenadeFlashBang
+      - cost: 650
+        crate: AU14PacketGrenadeTearGasFilled
       - cost: 2000
         crate: CMUCrateFlamerColony
         maxStock: 1
         stockReplenishDelay: 1800
     - name: Ammunition
       entries:
+      - cost: 60
+        crate: RMCMagazinePistolMK45
       - cost: 100
         crate: CMUCrateM20AColonyMagazine
       - cost: 240
@@ -258,13 +264,13 @@
       - cost: 200
         crate: AU14CrateBox357
       - cost: 200
-        crate: AU14CrateBoxMod88Mags
-      - cost: 200
         crate: AU14CrateBoxRSH9SL
       - cost: 220
         crate: AU14CrateBoxBasiraMagazines
       - cost: 250
         crate: AU14CrateBoxShotgunShells
+      - cost: 300
+        crate: RMCBoxShotgunBeanbag
       - cost: 180
         crate: AU14CrateBoxTPR23BMag
       - cost: 180

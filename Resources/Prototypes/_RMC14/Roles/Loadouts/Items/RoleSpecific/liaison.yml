@@ -48,3 +48,9 @@
       time: 630000 # 175 hours
   equipment:
     outerClothing: RMCJacketWindbreakerWEYA
+
+- type: loadout
+  id: LiaisonPK7RMC
+  dummyEntity: RMCWeaponPistolPK7
+  equipment:
+    belt: RMCBeltHolsterPistolWeYaPK7Fill

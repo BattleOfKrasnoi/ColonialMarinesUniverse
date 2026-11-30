@@ -12,6 +12,7 @@
     sound: "/Audio/Ambience/Antag/headrev_start.ogg"
   startingGear: AU14GearCannibal
   startingSkills:
+    RMCSkillEndurance: 1
     RMCSkillMedical: 1
     RMCSkillMeleeWeapons: 1
   components:

@@ -45,6 +45,8 @@
         crate: RMCCrateReplacementLights
     - name: WEYSEC Gear
       entries:
+      - cost: 150
+        crate: CMU14AttachmentUnderbarrelTaser
       - cost: 50
         crate: AU14AttachmentTwoPointSling
       - cost: 150
@@ -79,6 +81,8 @@
         crate: CMUCrateWYSentry
     - name: WEYSEC Ammo
       entries:
+      - cost: 550
+        crate: RMCCrateBoxMagazinePistolM77AP
       - cost: 50
         crate: CMUCrateNSG23Magazine
       - cost: 750

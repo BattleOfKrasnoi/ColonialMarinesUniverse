@@ -14,6 +14,7 @@
   startingGear: AU14GearSerialKiller
   startingSkills:
     RMCSkillCqc: 2
+    RMCSkillEndurance: 2
     RMCSkillMeleeWeapons: 3
   components:
   - type: SerialKiller

@@ -960,6 +960,42 @@
     - id: RMCMK80
 
 - type: entity
+  parent: RMCBeltHolsterPistolWeYa
+  id: RMCBeltHolsterPistolWeYaPK7Fill
+  name: WY-TM982 pattern PK-7 pistol holster rig
+  suffix: Filled, PK-7
+  components:
+  - type: StorageFill
+    contents:
+    - id: RMCMagazinePistolPK7
+      amount: 6
+    - id: RMCWeaponPistolPK7
+
+- type: entity
+  parent: RMCBeltHolsterPistolWeYa
+  id: RMCBeltHolsterPistolWeYaGoldHandcannonFill
+  name: WY-TM982 pattern golden peregrine handcannon holster rig
+  suffix: Filled, Golden Peregrine
+  components:
+  - type: StorageFill
+    contents:
+    - id: RMCMagazinePistolHandcannon
+      amount: 6
+    - id: RMCWeaponPistolHandcannonGold
+
+- type: entity
+  parent: RMCBeltHolsterPistolWeYa
+  id: RMCBeltHolsterPistolWeYaVP78SilencedFill
+  name: WY-TM982 pattern silenced VP-78 pistol holster rig
+  suffix: Filled, Silenced VP-78
+  components:
+  - type: StorageFill
+    contents:
+    - id: CMMagazinePistolMK80
+      amount: 6
+    - id: AU14WeaponPistolVP78Silenced
+
+- type: entity
   parent: RMCBeltHolsterPistol
   id: RMCBeltHolsterPistolSPP
   name: Type 47-S pistol holster rig
@@ -1013,6 +1049,18 @@
   id: RMCBeltHolsterPistolPMC
   name: M301 pistol holster rig
   description: The M301 is the standard load-bearing equipment of Weyland-Yutani PMC. It consists of a modular belt with various clips. This version has a holster assembly that allows one to carry the most common pistols. It also contains side pouches that can store most pistol magazines.
+
+- type: entity
+  parent: RMCBeltHolsterPistolPMC
+  id: RMCBeltHolsterPistolPMCM77TaserFill
+  name: M301 pistol holster rig
+  suffix: Filled, VP70MA06, Taser
+  components:
+  - type: StorageFill
+    contents:
+    - id: CMMagazinePistolM77AP
+      amount: 6
+    - id: RMCWeaponPistolM77Taser
 
 - type: entity
   parent: CMBeltMarine

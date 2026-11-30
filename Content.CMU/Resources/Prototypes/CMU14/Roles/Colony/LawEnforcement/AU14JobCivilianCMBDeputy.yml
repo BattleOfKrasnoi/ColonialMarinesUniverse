@@ -87,9 +87,9 @@
     id: AU14IDCardColonyCMBDeputy
     ears: AU14CMBHeadset
     outerClothing: RMCCoatBureauDeputy
-    suitstorage: AU14BeltHolsterPistolBlack
     pocket1: AU14PouchIFAKFill
     pocket2: AU14PouchGeneralLargeLEOFilled
+    suitstorage: CMUDeputyBeltHolsterPistolGlock75Fill
   storage:
     back:
     - CMUCameraGearM3aCivilian
@@ -109,3 +109,19 @@
     - AU14JobCivilianCMBDetective
   - type: Sprite
     state: syn_spawn
+
+- type: loadoutGroup
+  id: CMUDeputySidearmAU14
+  name: cmu-loadout-group-deputy-sidearm
+  minLimit: 1
+  maxLimit: 1
+  defaultSelected: 1
+  loadouts:
+  - CMUDeputySidearmGlock75
+  - CMUDetectiveSidearmSpearhead
+
+- type: roleLoadout
+  id: JobAU14JobCivilianCMBDeputy
+  points: 7
+  groups:
+  - CMUDeputySidearmAU14

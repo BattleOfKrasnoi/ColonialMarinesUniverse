@@ -97,6 +97,21 @@
           - CMMagazinePistolMK80
 
 - type: entity
+  parent: RMCMK80
+  id: AU14WeaponPistolVP78Silenced
+  name: VP-78 silenced pistol
+  components:
+  - type: AttachableHolder
+    slots:
+      rmc-aslot-barrel:
+        locked: true
+        startingAttachable: RMCAttachmentSuppressorCompact
+        whitelist:
+          tags:
+          - RMCAttachmentSuppressor
+          - RMCAttachmentSuppressorCompact
+
+- type: entity
   parent: CMBaseMagazinePistol
   id: CMMagazinePistolMK80
   name: VP-78 magazine (9mm Squash-Head)

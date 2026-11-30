@@ -165,6 +165,12 @@
 - type: loadout
   id: CMUDetectiveSidearmSpearhead
   dummyEntity: RMCWeaponRevolverSpearhead # both holsters share a name, so show the gun
+  effects:
+  - !type:JobRequirementLoadoutEffect
+    requirement:
+      !type:RoleTimeRequirement
+      role: AU14JobCivilianCMBDeputy
+      time: 90000 # 25 hours
   equipment:
     suitstorage: RMCBeltHolsterRevolverSpearheadFill
 
@@ -173,3 +179,20 @@
   dummyEntity: AU14WeaponRevolverM2019
   equipment:
     suitstorage: CMUBeltHolsterRevolverM2019Fill
+
+- type: loadout
+  id: CMUDeputySidearmGlock75
+  dummyEntity: CMU14WeaponPistolGlock75Taser
+  equipment:
+    suitstorage: CMUDeputyBeltHolsterPistolGlock75Fill
+
+- type: entity
+  parent: AU14BeltHolsterPistolBlack
+  id: CMUDeputyBeltHolsterPistolGlock75Fill
+  suffix: Filled, Deputy, Glock 75
+  components:
+  - type: StorageFill
+    contents:
+    - id: CMU14WeaponPistolGlock75Taser
+    - id: CMU14MagazinePistolGlock75
+      amount: 6

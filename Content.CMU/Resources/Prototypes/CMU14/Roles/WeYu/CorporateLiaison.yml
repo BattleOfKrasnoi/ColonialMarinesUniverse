@@ -124,6 +124,7 @@
   id: JobAU14JobCivilianCorporateLiaison
   points: 7
   groups:
+  - AU14CorporateLiaisonSidearm
   - CivSatchelAU14
   - PaperworkRMC
   - WYCLJumpsuitAU14
@@ -137,3 +138,40 @@
   - EyewearRMC
   - MasksRMC
   - HeadwearCLFAU14
+
+- type: loadoutGroup
+  id: AU14CorporateLiaisonSidearm
+  name: rmc-loadout-group-role-specific-weapon
+  minLimit: 1
+  maxLimit: 1
+  defaultSelected: 1
+  loadouts:
+  - LiaisonPK7RMC
+  - AU14CorporateLiaisonVP78Silenced
+  - AU14CorporateLiaisonGoldPeregrine
+
+- type: loadout
+  id: AU14CorporateLiaisonVP78Silenced
+  dummyEntity: AU14WeaponPistolVP78Silenced
+  cost: 1
+  effects:
+  - !type:JobRequirementLoadoutEffect
+    requirement:
+      !type:RoleTimeRequirement
+      role: AU14JobCivilianCorporateLiaison
+      time: 180000 # 50 hours
+  equipment:
+    belt: RMCBeltHolsterPistolWeYaVP78SilencedFill
+
+- type: loadout
+  id: AU14CorporateLiaisonGoldPeregrine
+  dummyEntity: RMCWeaponPistolHandcannonGold
+  cost: 1
+  effects:
+  - !type:JobRequirementLoadoutEffect
+    requirement:
+      !type:RoleTimeRequirement
+      role: AU14JobCivilianCorporateLiaison
+      time: 270000 # 75 hours
+  equipment:
+    belt: RMCBeltHolsterPistolWeYaGoldHandcannonFill

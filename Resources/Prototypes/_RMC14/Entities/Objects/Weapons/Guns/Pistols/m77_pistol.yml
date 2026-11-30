@@ -1,7 +1,7 @@
 - type: entity
   parent: CMWeaponPistolBase
   id: RMCWeaponPistolM77
-  name: Mod 88 combat pistol # TODO RMC14 sounds
+  name: VP70MA06 # TODO RMC14 sounds
   description: Standard issue Marine firearm. Also found in the hands of We-Yu PMC teams. Fires 9mm armor shredding rounds and is capable of 3-round burst.
   components:
   # cmu edit start: built-in ammo counter
@@ -82,6 +82,7 @@
           - RMCAttachmentBurstFireAssembly
           - RMCAttachmentFlashlightGrip
           - RMCAttachmentLaserSight
+          - CMU14AttachmentUnderbarrelTaser
   - type: AttachableHolderVisuals
     offsets:
       rmc-aslot-barrel: 0.625, 0.125
@@ -104,11 +105,25 @@
           tags:
           - CMMagazinePistolM77AP
 
+- type: entity
+  parent: RMCWeaponPistolM77
+  id: RMCWeaponPistolM77Taser
+  suffix: Underbarrel Taser
+  components:
+  - type: AttachableHolder
+    slots:
+      rmc-aslot-underbarrel:
+        locked: true
+        startingAttachable: CMU14AttachmentUnderbarrelTaser
+        whitelist:
+          tags:
+          - CMU14AttachmentUnderbarrelTaser
+
 
 - type: entity
   parent: CMBaseMagazinePistol
   id: CMMagazinePistolM77AP
-  name: Mod 88 AP magazine (9mm)
+  name: VP70 AP magazine (9mm)
   description: A 19-round armor-piercing magazine for the Mod 88 combat pistol. It has found common use with We-Yu PMC operators to defeat armored threats when terminal effect is authorized.
   components:
   - type: Tag
