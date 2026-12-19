@@ -140,3 +140,4 @@
           - RMCAttachmentMagneticHarness
           - RMCAttachmentS42xTelescopicMiniscope
       cmu-aslot-sling:
+        startingAttachable: AU14AttachmentTwoPointSling

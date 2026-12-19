@@ -1,5 +1,5 @@
 - type: entity
-  parent: [BaseItem, CMBaseWeaponGun, RMCBaseAttachableHolder, RMCBaseWeaponGunMagazineProvider]
+  parent: RMCWeaponPistolM77
   id: CMUWeaponPistolVP70MA6
   name: VP70MA6
   description: A newer variant of the Mod 88, produced by the WY PMC Dispatch Division for PPOs and regular Corporate Security. Features a lighter trigger and improved recoil mitigation.
